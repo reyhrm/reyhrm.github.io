@@ -39,5 +39,70 @@
         <li><strong>Skills demonstrated:</strong> Endpoint logging, SIEM log ingestion, Splunk searching, troubleshooting, technical documentation.</li>
     </ul>
 
+    <h2>Lab 3: Cryptography in Practice</h2>
+    <p>
+        <a href="https://github.com/reyhrm/Lab3_Cryptography_in_Practice">View on GitHub</a>
+    </p>
+    <ul>
+        <li><strong>The problem:</strong> Practice the cryptography an analyst uses daily: checking file integrity, reading certificate trust, and choosing the right control.</li>
+        <li><strong>Tools and technologies:</strong> SHA-256 hashing, browser certificate viewer, PKI and certificate chains, CRL / OCSP.</li>
+        <li><strong>What I did:</strong> Hashed a file before and after a one-word edit, made integrity decisions for matching and mismatched hashes, analyzed the certificate chain for www.iana.org, and matched six scenarios to the right control.</li>
+        <li><strong>Results:</strong> A single-word edit produced a completely different SHA-256 hash, and the certificate chain led from the site certificate through the WE1 intermediate to a trusted root.</li>
+        <li><strong>What I learned:</strong> A hash match supports integrity, a mismatch means do not trust the file, and each situation calls for a specific control such as full-disk encryption, digital signatures, an HSM, or tokenization.</li>
+        <li><strong>Skills demonstrated:</strong> Hash-based integrity checking, certificate chain analysis, applied cryptography decisions, security documentation.</li>
+    </ul>
+
+    <h2>Project 3: Wireshark Essentials</h2>
+    <p>
+        <a href="https://github.com/reyhrm/Project3_Wireshark_Essentials">View on GitHub</a>
+    </p>
+    <ul>
+        <li><strong>The problem:</strong> Learn what normal network traffic looks like and why encryption matters.</li>
+        <li><strong>Tools and technologies:</strong> Wireshark 4.6.9 on macOS, display filters, Follow TCP Stream.</li>
+        <li><strong>What I did:</strong> Installed Wireshark, captured live Wi-Fi traffic, filtered by IP address and by TLS, followed a TCP stream, and saved the capture as a .pcapng file.</li>
+        <li><strong>Results:</strong> Captured about 7,800 packets in roughly two minutes, most of it background activity, and the followed stream was unreadable because it was encrypted.</li>
+        <li><strong>What I learned:</strong> Encryption keeps page content, passwords, and messages unreadable to anyone capturing traffic, and packet captures give analysts evidence of who talked to whom.</li>
+        <li><strong>Skills demonstrated:</strong> Packet capture, display filters, protocol identification, TCP stream analysis, technical documentation.</li>
+    </ul>
+
+    <h2>Project 4: Wireshark Attack PCAP Analysis</h2>
+    <p>
+        <a href="https://github.com/reyhrm/Project4_Wireshark_Attack_PCAP_Analysis">View on GitHub</a>
+    </p>
+    <ul>
+        <li><strong>The problem:</strong> Identify attacker behavior in provided packet captures and support the conclusion with evidence.</li>
+        <li><strong>Tools and technologies:</strong> Wireshark, display filters, Follow TCP Stream.</li>
+        <li><strong>What I did:</strong> Opened a port scan capture, filtered the traffic, identified the attacker IP, followed the TCP stream, and reviewed an HTTP brute-force capture.</li>
+        <li><strong>Results:</strong> Identified a TCP SYN port scan from 192.168.56.10 against 192.168.56.20 (ports 20 to 29), and a repeating one-per-second pattern to port 80 consistent with automated brute-force activity.</li>
+        <li><strong>What I learned:</strong> Patterns matter more than single packets: ten SYN packets to sequential ports reveal a scan that one packet never would.</li>
+        <li><strong>Skills demonstrated:</strong> PCAP analysis, TCP flag interpretation, attacker identification, evidence-based reporting.</li>
+    </ul>
+
+    <h2>Project 6: Windows System Hardening</h2>
+    <p>
+        <a href="https://github.com/reyhrm/Project6_Windows_System_Hardening">View on GitHub</a>
+    </p>
+    <ul>
+        <li><strong>The problem:</strong> Reduce the weak points on a Windows system before any attack is visible.</li>
+        <li><strong>Tools and technologies:</strong> Windows Security, Services console, Windows Settings, Windows Defender Firewall.</li>
+        <li><strong>What I did:</strong> Turned on potentially unwanted app blocking and Tamper Protection, set an unneeded service to Manual start, set a 5-minute screen timeout, and confirmed the firewall is on for all network profiles.</li>
+        <li><strong>Results:</strong> Each change was verified with a screenshot of the final setting.</li>
+        <li><strong>What I learned:</strong> Hardening adds layers of defense so that if one control fails, others still help, and it is easier than recovering after damage.</li>
+        <li><strong>Skills demonstrated:</strong> Windows security configuration, attack surface reduction, service management, defense in depth.</li>
+    </ul>
+
+    <h2>Project 7: Authentication and Password Security</h2>
+    <p>
+        <a href="https://github.com/reyhrm/Project7_Authentication_Password_Security">View on GitHub</a>
+    </p>
+    <ul>
+        <li><strong>The problem:</strong> Show why password storage and password choice matter.</li>
+        <li><strong>Tools and technologies:</strong> Python, PowerShell, SHA-256 hashing, Windows 11.</li>
+        <li><strong>What I did:</strong> Ran a script that hashed sample passwords with SHA-256, then ran a script that checked a list of common passwords against a target hash.</li>
+        <li><strong>Results:</strong> The weak sample password was recovered from its hash almost instantly.</li>
+        <li><strong>What I learned:</strong> Systems store hashes so a stolen database does not reveal passwords, weak passwords fall quickly to common-password lists, and MFA plus long unique passphrases reduce the risk.</li>
+        <li><strong>Skills demonstrated:</strong> Password hashing, offline cracking concepts, Python scripting, authentication risk analysis.</li>
+    </ul>
+
 </body>
 </html>
