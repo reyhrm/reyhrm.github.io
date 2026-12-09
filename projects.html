@@ -22,10 +22,22 @@
     <h1>Cybersecurity Projects</h1>
 
     <p>
-        This page will document selected cybersecurity
-        projects and technical work completed throughout
-        my studies.
+        Selected cybersecurity projects and technical work
+        completed throughout my studies.
     </p>
+
+    <h2>Project 1: Build Your Mini SOC (Sysmon + Splunk)</h2>
+    <p>
+        <a href="https://github.com/reyhrm/Project1_Mini_SOC">View on GitHub</a>
+    </p>
+    <ul>
+        <li><strong>The problem:</strong> Show how activity on a Windows endpoint becomes a searchable security event an analyst can investigate.</li>
+        <li><strong>Tools and technologies:</strong> Sysmon, Splunk Enterprise, Windows 11 VM (VirtualBox), PowerShell, Event Viewer.</li>
+        <li><strong>What I did:</strong> Installed Sysmon with a configuration file, configured Splunk to ingest the Sysmon log, and verified the connection.</li>
+        <li><strong>Results:</strong> Splunk ingested 8,537 Sysmon events, and a <code>whoami</code> command I ran in PowerShell appeared in Splunk with its full command line.</li>
+        <li><strong>What I learned:</strong> Why Sysmon's detail matters for investigations, and why SOC teams use a SIEM instead of reading logs one machine at a time.</li>
+        <li><strong>Skills demonstrated:</strong> Endpoint logging, SIEM log ingestion, Splunk searching, troubleshooting, technical documentation.</li>
+    </ul>
 
 </body>
 </html>
