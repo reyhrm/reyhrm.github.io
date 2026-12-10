@@ -208,3 +208,52 @@ body::after {
         font-size: 0.55rem;
     }
 }
+
+/* Portfolio additions: profile photo, hero layout, word cloud */
+:root {
+    --cream: #f1d9c3;
+}
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    align-items: flex-start;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.hero img.profile {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 2px solid var(--cream);
+    box-shadow: 0 0 0 4px var(--card), 0 0 18px rgba(47, 212, 255, 0.25);
+}
+
+.hero .hero-text {
+    flex: 1 1 300px;
+    min-width: 0;
+}
+
+.hero .hero-text p {
+    color: var(--text);
+}
+
+.hero .hero-text p:first-child {
+    margin-top: 0;
+}
+
+img.cloud {
+    display: block;
+    width: min(900px, calc(100% - 2.5rem));
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+}
+
+.note {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
